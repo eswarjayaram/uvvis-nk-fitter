@@ -1,7 +1,0 @@
-streamlit
-numpy
-pandas
-scipy
-matplotlib
-openpyxl
-tmm
